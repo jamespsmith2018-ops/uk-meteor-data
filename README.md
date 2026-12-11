@@ -1,5 +1,7 @@
 # UK Meteor Network data
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=uk-meteors)
+
 A mirror of public data from the [UK Meteor Network](https://ukmeteornetwork.org/)
 (UKMON), downloaded by a GitHub Actions workflow and committed to this repository.
 
